@@ -7,7 +7,7 @@ Cooking, breakfasts, snack boxes and a tickable shopping list.
 
 ## Why two weeks
 
-Shopping happens on Saturday *for the week ahead*. A single-week page always showed the
+Shopping happens on Thursday *for the week ahead*. A single-week page always showed the
 week you'd already bought for. The switcher defaults to **next week** — the one you're
 actually shopping for.
 
@@ -22,6 +22,7 @@ actually shopping for.
 
 - [`archive/2026-w10/`](./archive/2026-w10/) · 27 Jul – 2 Aug
 - [`archive/2026-w11/`](./archive/2026-w11/) · 3 – 9 Aug
+- [`archive/2026-w26/`](./archive/2026-w26/) · 16 – 22 Nov
 
 ---
 
